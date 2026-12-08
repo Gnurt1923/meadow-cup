@@ -46,7 +46,7 @@ export const FORMATION = [
 export const ROLE_SHIFT = {
   keeper: { follow: 0.04, attack: 0.0 },
   back: { follow: 0.35, attack: 0.12 },
-  wide: { follow: 0.5, attack: 0.2 },
+  wide: { follow: 0.5, attack: 0.24 },
   mid: { follow: 0.55, attack: 0.18 },
   striker: { follow: 0.45, attack: 0.2 },
 };

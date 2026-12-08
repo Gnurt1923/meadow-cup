@@ -24,11 +24,12 @@ export function createCrowd() {
       add(x + (row % 2) * 0.45, -4.6 - row * 0.9, row * 0.75, homeShare);
     }
   }
-  // Terraces behind each goal.
+  // Terraces behind each goal: each end mostly one club's, with a pocket of travelling fans.
   for (let row = 0; row < 7; row += 1) {
     for (let y = -2; y <= PITCH.width + 2; y += 0.95) {
-      add(-9.5 - row * 0.9, y + (row % 2) * 0.45, row * 0.6, 0.9);
-      add(PITCH.length + 9.5 + row * 0.9, y + (row % 2) * 0.45, row * 0.6, 0.1);
+      const pocket = y > PITCH.width * 0.7;
+      add(-9.5 - row * 0.9, y + (row % 2) * 0.45, row * 0.6, pocket ? 0.15 : 0.9);
+      add(PITCH.length + 9.5 + row * 0.9, y + (row % 2) * 0.45, row * 0.6, pocket ? 0.85 : 0.1);
     }
   }
   // The near stand: a few low rows below the pitch.

@@ -31,6 +31,7 @@ function handIn(): void {
 
 try {
   handIn();
+  console.log(`main.ts: Meadow Cup handed in to ${out} (game/, screenshots/, dossier.json)`);
 } catch (err) {
   if (!(err instanceof DossierError)) throw err;
   console.error(`main.ts: no dossier.json written: ${err.message}`);
